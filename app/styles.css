@@ -1,4 +1,4 @@
-/* ===== پایه صفحه (تم مشکی و شیشه‌ای) ===== */
+/* ===== پایه صفحه (تم سفید و روشن) ===== */
 * {
   box-sizing: border-box;
 }
@@ -7,9 +7,44 @@ body {
   margin: 0;
   padding-bottom: 116px; /* جا برای نوار شناور پایین */
   font-family: 'Vazirmatn', sans-serif;
-  color: #f5f5f7;
-  background: #000000;
+  color: #141416;
+  background: #ffffff;
   min-height: 100vh;
+}
+
+/* ===== تصویر بالای سایت ===== */
+.hero {
+  position: relative;
+  width: 100%;
+  height: clamp(220px, 62vw, 380px);
+  overflow: hidden;
+  /* رنگ اطراف = رنگ زمینه‌ی خود عکس (سمت چپ روشن‌تر، سمت راست تیره‌تر) */
+  background: linear-gradient(90deg, rgb(197, 201, 209) 0%, rgb(213, 217, 224) 50%, rgb(229, 232, 240) 100%);
+}
+
+.hero-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 20%;
+  /* کمی زوم تا لبه‌های اضافه‌ی عکس بیرون برود */
+  transform: scale(1.08);
+}
+
+/* فید بالا و پایین عکس به داخل سایت (سفید) */
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    #ffffff 0%,
+    rgba(255, 255, 255, 0) 26%,
+    rgba(255, 255, 255, 0) 62%,
+    #ffffff 100%
+  );
+  pointer-events: none;
 }
 
 /* ===== بالای صفحه ===== */
@@ -19,24 +54,7 @@ body {
   justify-content: space-between;
   max-width: 480px;
   margin: 0 auto;
-  padding: 28px 18px 16px;
-}
-
-/* لوگو و نام فروشگاه در کنار هم */
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-width: 0;
-}
-
-.brand-logo {
-  width: 48px;
-  height: 48px;
-  flex-shrink: 0;
-  display: block;
-  border-radius: 50%;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+  padding: 14px 18px 12px;
 }
 
 .header-text {
@@ -49,13 +67,14 @@ body {
   font-weight: 900;
   line-height: 1.35;
   letter-spacing: -0.4px;
+  color: #111114;
   white-space: nowrap;
 }
 
 .header-text p {
   margin: 2px 0 0;
   font-size: 11px;
-  color: #9a9aa1;
+  color: #7c7c86;
   white-space: nowrap;
 }
 
@@ -63,8 +82,6 @@ body {
   .header { padding-left: 14px; padding-right: 14px; }
   .header-text h1 { font-size: 20px; }
   .header-text p { display: none; }
-  .brand { gap: 8px; }
-  .brand-logo { width: 40px; height: 40px; }
   .header-actions { gap: 6px; }
   .icon-btn { width: 40px; height: 40px; }
 }
@@ -78,28 +95,27 @@ body {
   gap: 10px;
 }
 
-/* دکمه‌های گرد شیشه‌ای بالای صفحه */
+/* دکمه‌های گرد بالای صفحه */
 .icon-btn {
   position: relative;
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.20);
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.04) 100%);
-  color: #ffffff;
+  border: 1px solid #e6e6ea;
+  background: #ffffff;
+  color: #1a1a1d;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   box-shadow:
-    0 8px 20px rgba(0, 0, 0, 0.55),
-    inset 0 1px 0 rgba(255, 255, 255, 0.30),
-    inset 0 -1px 0 rgba(255, 255, 255, 0.05);
+    0 8px 18px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
   transition: background 0.2s, transform 0.15s;
 }
 
 .icon-btn:hover {
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.26) 0%, rgba(255, 255, 255, 0.07) 100%);
+  background: #f5f5f7;
   transform: translateY(-1px);
 }
 
@@ -138,27 +154,25 @@ body {
 
 .placeholder {
   text-align: center;
-  color: #c9c9d0;
+  color: #5f5f6a;
   font-size: 14px;
   padding: 38px 16px;
-  background: linear-gradient(160deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.025) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #f7f7f9;
+  border: 1px solid #ebebef;
   border-radius: 26px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
 }
 
 .search {
   width: 100%;
   padding: 13px 20px;
   margin-bottom: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  border: 1px solid #e4e4e8;
   border-radius: 999px;
-  background: linear-gradient(150deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.035) 100%);
-  color: #f5f5f7;
+  background: #f5f5f7;
+  color: #141416;
   font-family: inherit;
   font-size: 14px;
   outline: none;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
   transition: border-color 0.2s, background 0.2s;
 }
 
@@ -167,15 +181,15 @@ body {
 }
 
 .search::placeholder {
-  color: #9a9aa1;
+  color: #8b8b94;
 }
 
 .search:focus {
-  border-color: rgba(198, 240, 107, 0.55);
-  background: linear-gradient(150deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.05) 100%);
+  border-color: #141416;
+  background: #ffffff;
 }
 
-/* ===== ردیف دسته‌بندی‌ها (دکمه‌های کپسولی شیشه‌ای) ===== */
+/* ===== ردیف دسته‌بندی‌ها (دکمه‌های کپسولی) ===== */
 .chips {
   display: flex;
   gap: 8px;
@@ -192,26 +206,25 @@ body {
   flex-shrink: 0;
   padding: 9px 18px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.03) 100%);
-  color: #e2e2e8;
+  border: 1px solid #e6e6ea;
+  background: #f5f5f7;
+  color: #3a3a42;
   font-family: inherit;
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
   transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 
 .chip:hover {
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.20) 0%, rgba(255, 255, 255, 0.06) 100%);
+  background: #ececef;
 }
 
 .chip.active {
-  background: linear-gradient(160deg, #ffffff 0%, #dcdce2 100%);
-  color: #111113;
+  background: #141416;
+  color: #ffffff;
   border-color: transparent;
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.18);
 }
 
 .section-title {
@@ -229,10 +242,10 @@ body {
 
 .section-title span {
   font-size: 12px;
-  color: #9a9aa1;
+  color: #7c7c86;
 }
 
-/* ===== کارت محصول (بلوک شیشه‌ای) ===== */
+/* ===== کارت محصول ===== */
 .product-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -241,13 +254,11 @@ body {
 
 .product-card {
   position: relative;
-  background: linear-gradient(160deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.025) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #ffffff;
+  border: 1px solid #ebebef;
   border-radius: 30px;
   overflow: hidden;
-  box-shadow:
-    0 14px 30px rgba(0, 0, 0, 0.5),
-    inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.07);
   display: flex;
   flex-direction: column;
   transition: transform 0.15s;
@@ -257,11 +268,11 @@ body {
   transform: translateY(-2px);
 }
 
-/* کارت اول روشن است، مثل کارت ویژه در عکس */
+/* کارت اول تیره است، برای تنوع */
 .product-card:first-child {
-  background: linear-gradient(165deg, #ffffff 0%, #e2e2e8 100%);
+  background: #141416;
   border-color: transparent;
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
 }
 
 .product-info {
@@ -274,11 +285,11 @@ body {
 .product-cat {
   font-size: 10px;
   font-weight: 500;
-  color: #a8a8b0;
+  color: #8a8a94;
 }
 
 .product-card:first-child .product-cat {
-  color: #6b6b73;
+  color: #b9b9c2;
 }
 
 .product-name {
@@ -286,22 +297,22 @@ body {
   font-weight: 800;
   line-height: 1.6;
   min-height: 48px;
-  color: #ffffff;
+  color: #141416;
 }
 
 .product-card:first-child .product-name {
-  color: #111113;
+  color: #ffffff;
 }
 
 .product-price {
   font-size: 13px;
   font-weight: 700;
-  color: #c6f06b;
+  color: #3d6a12;
   white-space: nowrap;
 }
 
 .product-card:first-child .product-price {
-  color: #4d7a1d;
+  color: #c6f06b;
 }
 
 .product-media {
@@ -313,9 +324,8 @@ body {
   align-items: center;
   justify-content: center;
   font-size: 50px;
-  border: 1px solid rgba(255, 255, 255, 0.10);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
-  background-image: radial-gradient(circle at 50% 35%, rgba(255, 255, 255, 0.20), transparent 65%);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  background-image: radial-gradient(circle at 50% 35%, rgba(255, 255, 255, 0.22), transparent 65%);
 }
 
 .add-btn {
@@ -326,8 +336,8 @@ body {
   height: 36px;
   border: none;
   border-radius: 50%;
-  background: #ffffff;
-  color: #111113;
+  background: #141416;
+  color: #ffffff;
   font-size: 21px;
   font-weight: 600;
   line-height: 1;
@@ -335,13 +345,14 @@ body {
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
   transition: transform 0.15s, background 0.15s, color 0.15s;
 }
 
 .add-btn:hover {
   transform: scale(1.06);
   background: #c6f06b;
+  color: #111113;
 }
 
 .product-card:first-child .add-btn {
@@ -350,19 +361,19 @@ body {
 }
 
 .product-card:first-child .add-btn:hover {
-  background: #111113;
-  color: #c6f06b;
+  background: #ffffff;
+  color: #111113;
 }
 
 .empty {
   grid-column: 1 / -1;
   text-align: center;
-  color: #9a9aa1;
+  color: #8b8b94;
   font-size: 14px;
   padding: 36px 0;
 }
 
-/* ===== نوار منوی پایین (شیشه‌ای، شناور) ===== */
+/* ===== نوار منوی پایین (شناور) ===== */
 .bottom-nav {
   position: fixed;
   bottom: 16px;
@@ -374,15 +385,13 @@ body {
   justify-content: space-between;
   align-items: center;
   gap: 8px;
-  background: linear-gradient(160deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.03) 100%);
+  background: rgba(255, 255, 255, 0.82);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(0, 0, 0, 0.07);
   border-radius: 999px;
   padding: 9px 10px;
-  box-shadow:
-    0 18px 40px rgba(0, 0, 0, 0.6),
-    inset 0 1px 0 rgba(255, 255, 255, 0.26);
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.16);
   z-index: 10;
 }
 
@@ -390,15 +399,14 @@ body {
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.03) 100%);
+  border: 1px solid #e8e8ec;
+  background: #f4f4f6;
   padding: 0;
-  color: #e5e5ea;
+  color: #2c2c33;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.26);
   transition: color 0.2s, background 0.2s, transform 0.15s;
 }
 
@@ -407,17 +415,16 @@ body {
 }
 
 .nav-item:hover {
-  color: #ffffff;
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.06) 100%);
+  background: #e9e9ec;
 }
 
 .nav-item.active {
   width: 56px;
   height: 56px;
-  background: linear-gradient(160deg, #ffffff 0%, #dcdce2 100%);
+  background: #141416;
   border-color: transparent;
-  color: #111113;
-  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  color: #ffffff;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.3);
 }
 
 .nav-item.active svg {
