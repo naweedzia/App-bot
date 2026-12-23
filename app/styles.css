@@ -59,11 +59,18 @@ body {
   white-space: nowrap;
 }
 
-@media (max-width: 340px) {
-  .header-text h1 { font-size: 21px; }
-  .brand-logo { width: 42px; height: 42px; }
+@media (max-width: 360px) {
+  .header { padding-left: 14px; padding-right: 14px; }
+  .header-text h1 { font-size: 20px; }
+  .header-text p { display: none; }
+  .brand { gap: 8px; }
+  .brand-logo { width: 40px; height: 40px; }
   .header-actions { gap: 6px; }
-  .icon-btn { width: 42px; height: 42px; }
+  .icon-btn { width: 40px; height: 40px; }
+}
+
+@media (min-width: 361px) and (max-width: 400px) {
+  .header-text h1 { font-size: 22px; }
 }
 
 .header-actions {
