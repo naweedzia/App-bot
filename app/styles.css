@@ -27,7 +27,7 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 50% 20%;
+  object-position: 50% 6%;
   /* کمی زوم تا لبه‌های اضافه‌ی عکس بیرون برود */
   transform: scale(1.08);
 }
