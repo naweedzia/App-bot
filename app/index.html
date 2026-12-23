@@ -15,50 +15,37 @@
   <!-- ===== صفحه خانه ===== -->
   <main class="home">
 
-    <!-- عکس تمام صفحه (عکس آپلودشده) -->
-    <img class="cover" src="pic/banner.webp" width="1200" height="1583" alt="شال و روسری ضیایی" />
+    <!-- عکس هدر (بدون زوم، پایین آن محو می‌شود) -->
+    <img class="cover" src="pic/banner.webp" width="1092" height="1214" alt="شال و روسری ضیایی" />
 
-    <!-- کارت شیشه‌ای پایین صفحه -->
-    <section class="card">
-
-      <div class="card-head">
-        <h1>شال و روسری<br />ضیایی</h1>
-        <button class="expand" type="button" aria-label="باز کردن">
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M14 4h6v6" />
-            <path d="m20 4-7 7" />
-            <path d="M10 20H4v-6" />
-            <path d="m4 20 7-7" />
-          </svg>
-        </button>
-      </div>
-
-      <div class="line"></div>
-
-      <div class="stats">
-        <div class="stat">
-          <b>۱۲۷</b>
-          <span>پست</span>
-        </div>
-        <div class="stat">
-          <b>۲۴ هزار</b>
-          <span>دنبال‌کننده</span>
-        </div>
-        <div class="stat">
-          <b>۱۳۷۴</b>
-          <span>دنبال‌شده</span>
-        </div>
-      </div>
-
-      <div class="thumbs">
-        <img src="pic/banner.webp" alt="شال و روسری ضیایی" />
-        <img src="pic/banner.webp" alt="شال و روسری ضیایی" />
-        <img src="pic/banner.webp" alt="شال و روسری ضیایی" />
-      </div>
-
-      <button class="follow" type="button">دنبال کردن</button>
-
-    </section>
+    <!-- منوی شیشه‌ای ثابت پایین صفحه -->
+    <nav class="menu" aria-label="منو">
+      <button type="button" aria-label="خانه">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10.5 12 3l9 7.5" />
+          <path d="M5 9.5V21h14V9.5" />
+        </svg>
+      </button>
+      <button type="button" aria-label="جستجو">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m21 21-4.3-4.3" />
+        </svg>
+      </button>
+      <button type="button" aria-label="سبد خرید">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="9" cy="20" r="1.5" />
+          <circle cx="17" cy="20" r="1.5" />
+          <path d="M3 4h2l2.5 11h11l2-7H7" />
+        </svg>
+      </button>
+      <button type="button" aria-label="پروفایل">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4 21c0-4 4-6 8-6s8 2 8 6" />
+        </svg>
+      </button>
+    </nav>
 
   </main>
 
