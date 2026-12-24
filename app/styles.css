@@ -101,8 +101,8 @@ body {
 }
 
 .cat {
-  flex: 0 0 70px;
-  width: 70px;
+  flex: 0 0 58px;
+  width: 58px;
   padding: 0;
   border: none;
   background: transparent;
@@ -110,26 +110,28 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 6px;
+  gap: 0;
   cursor: pointer;
 }
 
 .cat-box {
-  width: 70px;
-  height: 70px;
-  border-radius: 18px;
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
   background: rgba(255, 255, 255, 0.78);
   border: 1px solid rgba(255, 255, 255, 0.95);
   box-shadow: 0 8px 20px rgba(30, 24, 18, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
   color: #a3a3a3;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 3px;
   transition: background 0.2s, color 0.2s, box-shadow 0.2s;
 }
 
 .cat-lbl {
-  font-size: 11px;
+  font-size: 9.5px;
   line-height: 1;
   color: #8f8f8f;
   white-space: nowrap;
