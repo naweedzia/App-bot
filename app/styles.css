@@ -206,9 +206,7 @@ body {
   border-radius: 0 26px 26px 0;
   border: 1px solid rgba(255, 255, 255, 0.18);
   border-left: none;
-  background: rgba(14, 14, 16, 0.6);
-  -webkit-backdrop-filter: blur(20px) saturate(1.4);
-  backdrop-filter: blur(20px) saturate(1.4);
+  background: #0b0b0d;
   box-shadow: 12px 0 36px rgba(0, 0, 0, 0.22);
   transform: translateX(-105%);
   transition: transform 0.32s cubic-bezier(0.22, 0.8, 0.3, 1);
@@ -280,9 +278,7 @@ body {
   bottom: calc(12px + env(safe-area-inset-bottom, 0px));
   height: 54px;
   border-radius: 27px;
-  background: rgba(14, 14, 16, 0.62);
-  -webkit-backdrop-filter: blur(18px) saturate(1.4);
-  backdrop-filter: blur(18px) saturate(1.4);
+  background: #0b0b0d;
   border: 1px solid rgba(255, 255, 255, 0.18);
   box-shadow: 0 8px 26px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.14);
   display: flex;
