@@ -350,10 +350,11 @@ body {
   padding: 14px 14px 10px;
 }
 
-.explore-head span {
+.explore-head a {
   font-size: 13px;
   font-weight: 700;
   color: #17171a;
+  text-decoration: none;
 }
 
 .explore-grid {
