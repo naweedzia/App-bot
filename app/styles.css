@@ -40,13 +40,13 @@ body {
   top: 0;
   left: 0;
   right: 0;
-  height: 55%;
+  height: 44%;
   display: block;
   width: 100%;
   object-fit: cover;
   object-position: center top;
-  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 45%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 45%, transparent 100%);
 }
 
 /* ===== نام برند بدون کادر، سمت چپ تصویر ===== */
