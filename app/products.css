@@ -203,6 +203,67 @@ body {
   background: rgba(255, 255, 255, 0.1);
 }
 
+/* ===== منوی مشکی ثابت پایین صفحه ===== */
+.menu {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  height: 54px;
+  border-radius: 27px;
+  background: #0b0b0d;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 0 6px;
+  z-index: 6;
+}
+
+.menu button,
+.menu a {
+  position: relative;
+  flex: 0 0 auto;
+  min-width: 60px;
+  padding: 0 13px;
+  height: 43px;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  border-radius: 21px;
+  font-family: inherit;
+  font-size: 10px;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.menu button.active,
+.menu a.active,
+.menu button:hover,
+.menu a:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.menu .lbl {
+  font-size: 10px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.menu button:active,
+.menu a:active {
+  transform: scale(0.96);
+}
+
 /* صفحه‌های پهن‌تر از موبایل */
 @media (min-width: 520px) {
   body {
@@ -214,8 +275,14 @@ body {
   }
 
   .page {
+    height: min(860px, calc(100dvh - 48px));
     min-height: 0;
+    overflow-y: auto;
     border-radius: 38px;
     box-shadow: 0 30px 80px rgba(30, 24, 18, 0.2);
+  }
+
+  .menu {
+    bottom: calc(36px + env(safe-area-inset-bottom, 0px));
   }
 }
