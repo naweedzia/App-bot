@@ -55,9 +55,9 @@ body {
   left: 50%;
   transform: translateX(-50%);
   bottom: calc(12px + env(safe-area-inset-bottom, 0px));
-  height: 48px;
-  border-radius: 24px;
-  background: rgba(14, 14, 16, 0.42);
+  height: 54px;
+  border-radius: 27px;
+  background: rgba(14, 14, 16, 0.62);
   -webkit-backdrop-filter: blur(18px) saturate(1.4);
   backdrop-filter: blur(18px) saturate(1.4);
   border: 1px solid rgba(255, 255, 255, 0.18);
@@ -73,9 +73,9 @@ body {
 .menu button {
   position: relative;
   flex: 0 0 auto;
-  min-width: 54px;
-  padding: 0 12px;
-  height: 38px;
+  min-width: 60px;
+  padding: 0 13px;
+  height: 43px;
   border: none;
   background: transparent;
   color: #ffffff;
@@ -84,9 +84,9 @@ body {
   align-items: center;
   justify-content: center;
   gap: 1px;
-  border-radius: 19px;
+  border-radius: 21px;
   font-family: inherit;
-  font-size: 9px;
+  font-size: 10px;
   line-height: 1;
   cursor: pointer;
   transition: background 0.2s;
@@ -97,7 +97,7 @@ body {
 }
 
 .menu .lbl {
-  font-size: 9px;
+  font-size: 10px;
   line-height: 1;
   white-space: nowrap;
 }
@@ -113,10 +113,10 @@ body {
 /* نقطه قرمز اعلان روی آیکن */
 .menu .dot {
   position: absolute;
-  right: 24px;
-  bottom: 17px;
-  width: 6px;
-  height: 6px;
+  right: 27px;
+  bottom: 19px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
   background: #ff2d55;
 }
@@ -138,6 +138,6 @@ body {
   }
 
   .menu {
-    border-radius: 24px;
+    border-radius: 27px;
   }
 }
