@@ -40,16 +40,15 @@ body {
   left: 0;
   right: 0;
   z-index: 4;
-  display: flex;
+  display: grid;
+  grid-template-columns: 44px 1fr 44px;
   align-items: center;
-  justify-content: space-between;
-  gap: 10px;
   padding: calc(10px + env(safe-area-inset-top, 0px)) 14px 84px;
   background: linear-gradient(to bottom, #ffffff 52%, rgba(255, 255, 255, 0) 100%);
 }
 
 .phead-text {
-  flex: 1;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -75,7 +74,7 @@ body {
 }
 
 .logo {
-  flex: 0 0 auto;
+  justify-self: start;
   width: 42px;
   height: 42px;
   border-radius: 50%;
@@ -84,7 +83,7 @@ body {
 }
 
 .menu-btn {
-  flex: 0 0 auto;
+  justify-self: end;
   width: 42px;
   height: 42px;
   padding: 0;
@@ -105,6 +104,8 @@ body {
 .photo {
   position: relative;
   z-index: 1;
+  padding-top: 74px;
+  background: #ffffff;
 }
 
 .photo img {
