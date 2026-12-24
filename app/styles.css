@@ -30,8 +30,14 @@ body {
   height: 100vh;
   height: 100dvh;
   min-height: 560px;
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: none;
   background: #ffffff;
+}
+
+.home::-webkit-scrollbar {
+  display: none;
 }
 
 /* عکس هدر: بدون زوم؛ پایین آن محو می‌شود تا در پس‌زمینه گم شود */
@@ -270,9 +276,43 @@ body {
   background: rgba(255, 255, 255, 0.16);
 }
 
-/* ===== منوی مشکی شیشه‌ای ثابت پایین صفحه ===== */
+/* ===== شبکه عکس پایین صفحه ===== */
+.explore {
+  margin-top: 100vh;
+  margin-top: 100dvh;
+  padding-bottom: 84px;
+  background: #ffffff;
+}
+
+.explore-head {
+  display: flex;
+  justify-content: flex-start;
+  padding: 14px 14px 10px;
+}
+
+.explore-head span {
+  font-size: 13px;
+  font-weight: 700;
+  color: #17171a;
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+
+.explore-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+}
+
+/* ===== منوی مشکی ثابت پایین صفحه ===== */
 .menu {
-  position: absolute;
+  position: fixed;
   left: 50%;
   transform: translateX(-50%);
   bottom: calc(12px + env(safe-area-inset-bottom, 0px));
@@ -347,5 +387,10 @@ body {
 
   .menu {
     border-radius: 27px;
+    bottom: calc(36px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .explore {
+    margin-top: min(860px, calc(100dvh - 48px));
   }
 }
