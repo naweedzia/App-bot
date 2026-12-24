@@ -118,10 +118,10 @@ body {
   width: 58px;
   height: 58px;
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.78);
-  border: 1px solid rgba(255, 255, 255, 0.95);
-  box-shadow: 0 8px 20px rgba(30, 24, 18, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
-  color: #a3a3a3;
+  background: #0b0b0d;
+  border: 1px solid transparent;
+  box-shadow: 0 8px 20px rgba(30, 24, 18, 0.18);
+  color: #ffffff;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -133,19 +133,19 @@ body {
 .cat-lbl {
   font-size: 9.5px;
   line-height: 1;
-  color: #8f8f8f;
+  color: #ffffff;
   white-space: nowrap;
 }
 
 .cat.active .cat-box {
-  background: #17171a;
-  border-color: transparent;
-  color: #f2f2f2;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  background: #2c2c31;
+  border-color: rgba(255, 255, 255, 0.85);
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
 }
 
 .cat.active .cat-lbl {
-  color: #17171a;
+  color: #ffffff;
   font-weight: 700;
 }
 
@@ -327,17 +327,6 @@ body {
 
 .menu button:active {
   transform: scale(0.96);
-}
-
-/* نقطه قرمز اعلان روی آیکن */
-.menu .dot {
-  position: absolute;
-  right: 27px;
-  bottom: 19px;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #ff2d55;
 }
 
 /* صفحه‌های پهن‌تر از موبایل */
