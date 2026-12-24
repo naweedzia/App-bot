@@ -43,8 +43,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: calc(10px + env(safe-area-inset-top, 0px)) 14px 34px;
-  background: linear-gradient(to bottom, #ffffff 46%, rgba(255, 255, 255, 0) 100%);
+  padding: calc(10px + env(safe-area-inset-top, 0px)) 14px 54px;
+  background: linear-gradient(to bottom, #ffffff 40%, rgba(255, 255, 255, 0) 100%);
 }
 
 .phead-text {
