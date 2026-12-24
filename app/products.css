@@ -70,7 +70,7 @@ body {
   align-items: flex-start;
   gap: 2px;
   line-height: 1;
-  text-align: left;
+  text-align: right;
 }
 
 .brand-en {
@@ -283,26 +283,24 @@ body {
   border-bottom-color: var(--ink);
 }
 
-/* ===== گرید محصولات ===== */
+/* ===== گرید محصولات (عکس‌ها کامل و بدون کادر) ===== */
 .grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 16px 14px;
-  padding: 16px 16px 0;
+  gap: 2px;
+  padding: 2px 0 0;
 }
 
 .card {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
+  position: relative;
+  display: block;
 }
 
 .thumb {
   display: block;
-  border-radius: 14px;
   overflow: hidden;
   background: var(--soft);
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1;
 }
 
 .thumb img {
@@ -315,6 +313,22 @@ body {
 
 .card:hover .thumb img {
   transform: scale(1.04);
+}
+
+/* متن و قلب روی پایین عکس با فید سفید */
+.card-info {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  padding: 38px 10px 10px;
+  background: linear-gradient(to top, #ffffff 38%, rgba(255, 255, 255, 0));
+  pointer-events: none;
+}
+
+.card-info .heart {
+  pointer-events: auto;
 }
 
 .card-row {
