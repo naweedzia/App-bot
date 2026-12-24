@@ -52,11 +52,11 @@ body {
 /* ===== منوی مشکی شیشه‌ای ثابت پایین صفحه ===== */
 .menu {
   position: absolute;
-  left: 12px;
-  right: 12px;
+  left: 16px;
+  right: 16px;
   bottom: calc(12px + env(safe-area-inset-bottom, 0px));
-  height: 54px;
-  border-radius: 27px;
+  height: 48px;
+  border-radius: 24px;
   background: rgba(14, 14, 16, 0.42);
   -webkit-backdrop-filter: blur(18px) saturate(1.4);
   backdrop-filter: blur(18px) saturate(1.4);
@@ -65,27 +65,39 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 8px;
+  padding: 0 6px;
   z-index: 5;
 }
 
 .menu button {
   position: relative;
   flex: 1;
-  height: 40px;
+  height: 38px;
   border: none;
   background: transparent;
   color: #ffffff;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  border-radius: 20px;
+  gap: 1px;
+  padding: 0;
+  border-radius: 19px;
+  font-family: inherit;
+  font-size: 9px;
+  line-height: 1;
   cursor: pointer;
   transition: background 0.2s;
 }
 
 .menu button.active {
   background: rgba(255, 255, 255, 0.14);
+}
+
+.menu .lbl {
+  font-size: 9px;
+  line-height: 1;
+  white-space: nowrap;
 }
 
 .menu button:hover {
@@ -99,10 +111,10 @@ body {
 /* نقطه قرمز اعلان روی آیکن */
 .menu .dot {
   position: absolute;
-  right: 28%;
-  bottom: 8px;
-  width: 7px;
-  height: 7px;
+  right: 27%;
+  bottom: 17px;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
   background: #ff2d55;
 }
@@ -124,6 +136,6 @@ body {
   }
 
   .menu {
-    border-radius: 27px;
+    border-radius: 24px;
   }
 }
