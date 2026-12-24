@@ -279,7 +279,7 @@ body {
 /* ===== بنر تبلیغاتی ===== */
 .promo {
   position: absolute;
-  top: 55%;
+  top: 50%;
   left: 14px;
   right: 14px;
   height: 112px;
